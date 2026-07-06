@@ -1,0 +1,365 @@
+[2026-07-06T10:00:57.745944] TO: hradmin@hrflow.com
+SUBJECT: LATE ALERT: Jane Smith has not checked in
+BODY:
+Employee Jane Smith (ID: 4) has not checked in today (2026-07-06) by 10:00 AM limit.
+----------------------------------------
+[2026-07-06T10:00:57.748798] TO: employee@hrflow.com
+SUBJECT: Late Check-In Reminder
+BODY:
+Dear Jane,
+
+This is a friendly reminder that you have not checked in on HRFlow today (2026-07-06). The daily check-in limit is 10:00 AM. Please check in as soon as possible.
+
+Best regards,
+HR Team
+----------------------------------------
+[2026-07-06T12:34:18.980392] TO: hradmin@hrflow.com
+SUBJECT: LATE ALERT: Jane Smith has not checked in
+BODY:
+Employee Jane Smith (ID: 4) has not checked in today (2026-07-06) by 10:00 AM limit.
+----------------------------------------
+[2026-07-06T12:34:18.981792] TO: employee@hrflow.com
+SUBJECT: Late Check-In Reminder
+BODY:
+Dear Jane,
+
+This is a friendly reminder that you have not checked in on HRFlow today (2026-07-06). The daily check-in limit is 10:00 AM. Please check in as soon as possible.
+
+Best regards,
+HR Team
+----------------------------------------
+[2026-07-06T12:53:03.280551] TO: hradmin@hrflow.com
+SUBJECT: LATE ALERT: Jane Smith has not checked in
+BODY:
+Employee Jane Smith (ID: 4) has not checked in today (2026-07-06) by 10:00 AM limit.
+----------------------------------------
+[2026-07-06T12:53:03.281719] TO: employee@hrflow.com
+SUBJECT: Late Check-In Reminder
+BODY:
+Dear Jane,
+
+This is a friendly reminder that you have not checked in on HRFlow today (2026-07-06). The daily check-in limit is 10:00 AM. Please check in as soon as possible.
+
+Best regards,
+HR Team
+----------------------------------------
+[2026-07-06T13:00:06.012753] TO: hradmin@hrflow.com
+SUBJECT: LATE ALERT: Jane Smith has not checked in
+BODY:
+Employee Jane Smith (ID: 4) has not checked in today (2026-07-06) by 10:00 AM limit.
+----------------------------------------
+[2026-07-06T13:00:06.014581] TO: employee@hrflow.com
+SUBJECT: Late Check-In Reminder
+BODY:
+Dear Jane,
+
+This is a friendly reminder that you have not checked in on HRFlow today (2026-07-06). The daily check-in limit is 10:00 AM. Please check in as soon as possible.
+
+Best regards,
+HR Team
+----------------------------------------
+[2026-07-06T13:07:51.580468] TO: hradmin@hrflow.com
+SUBJECT: Late Check-In Notification: Jane Smith
+BODY:
+Employee Jane Smith checked in late today (2026-07-06) at 13:07:51.
+----------------------------------------
+[2026-07-06T13:39:58.572329] TO: hradmin@hrflow.com
+SUBJECT: LATE ALERT: Robert Thompson has not checked in
+BODY:
+Employee Robert Thompson (ID: 25) has not checked in today (2026-07-06) by 10:00 AM limit.
+----------------------------------------
+[2026-07-06T13:39:58.573927] TO: robert.thompson@hrflow.com
+SUBJECT: Late Check-In Reminder
+BODY:
+Dear Robert,
+
+This is a friendly reminder that you have not checked in on HRFlow today (2026-07-06). The daily check-in limit is 10:00 AM. Please check in as soon as possible.
+
+Best regards,
+HR Team
+----------------------------------------
+[2026-07-06T13:39:58.579526] TO: hradmin@hrflow.com
+SUBJECT: LATE ALERT: Linda Hernandez has not checked in
+BODY:
+Employee Linda Hernandez (ID: 26) has not checked in today (2026-07-06) by 10:00 AM limit.
+----------------------------------------
+[2026-07-06T13:39:58.580583] TO: linda.hernandez@hrflow.com
+SUBJECT: Late Check-In Reminder
+BODY:
+Dear Linda,
+
+This is a friendly reminder that you have not checked in on HRFlow today (2026-07-06). The daily check-in limit is 10:00 AM. Please check in as soon as possible.
+
+Best regards,
+HR Team
+----------------------------------------
+[2026-07-06T13:39:58.581795] TO: hradmin@hrflow.com
+SUBJECT: LATE ALERT: Sandra Moore has not checked in
+BODY:
+Employee Sandra Moore (ID: 27) has not checked in today (2026-07-06) by 10:00 AM limit.
+----------------------------------------
+[2026-07-06T13:39:58.582895] TO: sandra.moore@hrflow.com
+SUBJECT: Late Check-In Reminder
+BODY:
+Dear Sandra,
+
+This is a friendly reminder that you have not checked in on HRFlow today (2026-07-06). The daily check-in limit is 10:00 AM. Please check in as soon as possible.
+
+Best regards,
+HR Team
+----------------------------------------
+[2026-07-06T13:39:58.583968] TO: hradmin@hrflow.com
+SUBJECT: LATE ALERT: Joshua Williams has not checked in
+BODY:
+Employee Joshua Williams (ID: 28) has not checked in today (2026-07-06) by 10:00 AM limit.
+----------------------------------------
+[2026-07-06T13:39:58.585038] TO: joshua.williams@hrflow.com
+SUBJECT: Late Check-In Reminder
+BODY:
+Dear Joshua,
+
+This is a friendly reminder that you have not checked in on HRFlow today (2026-07-06). The daily check-in limit is 10:00 AM. Please check in as soon as possible.
+
+Best regards,
+HR Team
+----------------------------------------
+[2026-07-06T13:39:58.586194] TO: hradmin@hrflow.com
+SUBJECT: LATE ALERT: Kimberly Thomas has not checked in
+BODY:
+Employee Kimberly Thomas (ID: 29) has not checked in today (2026-07-06) by 10:00 AM limit.
+----------------------------------------
+[2026-07-06T13:39:58.587220] TO: kimberly.thomas@hrflow.com
+SUBJECT: Late Check-In Reminder
+BODY:
+Dear Kimberly,
+
+This is a friendly reminder that you have not checked in on HRFlow today (2026-07-06). The daily check-in limit is 10:00 AM. Please check in as soon as possible.
+
+Best regards,
+HR Team
+----------------------------------------
+[2026-07-06T13:39:58.588812] TO: hradmin@hrflow.com
+SUBJECT: LATE ALERT: Jessica Sanchez has not checked in
+BODY:
+Employee Jessica Sanchez (ID: 30) has not checked in today (2026-07-06) by 10:00 AM limit.
+----------------------------------------
+[2026-07-06T13:39:58.589968] TO: jessica.sanchez@hrflow.com
+SUBJECT: Late Check-In Reminder
+BODY:
+Dear Jessica,
+
+This is a friendly reminder that you have not checked in on HRFlow today (2026-07-06). The daily check-in limit is 10:00 AM. Please check in as soon as possible.
+
+Best regards,
+HR Team
+----------------------------------------
+[2026-07-06T13:39:58.591510] TO: hradmin@hrflow.com
+SUBJECT: LATE ALERT: Michael Thompson has not checked in
+BODY:
+Employee Michael Thompson (ID: 31) has not checked in today (2026-07-06) by 10:00 AM limit.
+----------------------------------------
+[2026-07-06T13:39:58.594408] TO: michael.thompson@hrflow.com
+SUBJECT: Late Check-In Reminder
+BODY:
+Dear Michael,
+
+This is a friendly reminder that you have not checked in on HRFlow today (2026-07-06). The daily check-in limit is 10:00 AM. Please check in as soon as possible.
+
+Best regards,
+HR Team
+----------------------------------------
+[2026-07-06T13:39:58.596087] TO: hradmin@hrflow.com
+SUBJECT: LATE ALERT: Jennifer Clark has not checked in
+BODY:
+Employee Jennifer Clark (ID: 32) has not checked in today (2026-07-06) by 10:00 AM limit.
+----------------------------------------
+[2026-07-06T13:39:58.597381] TO: jennifer.clark@hrflow.com
+SUBJECT: Late Check-In Reminder
+BODY:
+Dear Jennifer,
+
+This is a friendly reminder that you have not checked in on HRFlow today (2026-07-06). The daily check-in limit is 10:00 AM. Please check in as soon as possible.
+
+Best regards,
+HR Team
+----------------------------------------
+[2026-07-06T13:39:58.598676] TO: hradmin@hrflow.com
+SUBJECT: LATE ALERT: James Martin has not checked in
+BODY:
+Employee James Martin (ID: 33) has not checked in today (2026-07-06) by 10:00 AM limit.
+----------------------------------------
+[2026-07-06T13:39:58.599631] TO: james.martin@hrflow.com
+SUBJECT: Late Check-In Reminder
+BODY:
+Dear James,
+
+This is a friendly reminder that you have not checked in on HRFlow today (2026-07-06). The daily check-in limit is 10:00 AM. Please check in as soon as possible.
+
+Best regards,
+HR Team
+----------------------------------------
+[2026-07-06T13:39:58.600666] TO: hradmin@hrflow.com
+SUBJECT: LATE ALERT: Sarah Wilson has not checked in
+BODY:
+Employee Sarah Wilson (ID: 34) has not checked in today (2026-07-06) by 10:00 AM limit.
+----------------------------------------
+[2026-07-06T13:39:58.601625] TO: sarah.wilson@hrflow.com
+SUBJECT: Late Check-In Reminder
+BODY:
+Dear Sarah,
+
+This is a friendly reminder that you have not checked in on HRFlow today (2026-07-06). The daily check-in limit is 10:00 AM. Please check in as soon as possible.
+
+Best regards,
+HR Team
+----------------------------------------
+[2026-07-06T13:39:58.602593] TO: hradmin@hrflow.com
+SUBJECT: LATE ALERT: Anthony Lopez has not checked in
+BODY:
+Employee Anthony Lopez (ID: 35) has not checked in today (2026-07-06) by 10:00 AM limit.
+----------------------------------------
+[2026-07-06T13:39:58.604115] TO: anthony.lopez@hrflow.com
+SUBJECT: Late Check-In Reminder
+BODY:
+Dear Anthony,
+
+This is a friendly reminder that you have not checked in on HRFlow today (2026-07-06). The daily check-in limit is 10:00 AM. Please check in as soon as possible.
+
+Best regards,
+HR Team
+----------------------------------------
+[2026-07-06T13:39:58.605727] TO: hradmin@hrflow.com
+SUBJECT: LATE ALERT: Donald Lopez has not checked in
+BODY:
+Employee Donald Lopez (ID: 36) has not checked in today (2026-07-06) by 10:00 AM limit.
+----------------------------------------
+[2026-07-06T13:39:58.609032] TO: donald.lopez@hrflow.com
+SUBJECT: Late Check-In Reminder
+BODY:
+Dear Donald,
+
+This is a friendly reminder that you have not checked in on HRFlow today (2026-07-06). The daily check-in limit is 10:00 AM. Please check in as soon as possible.
+
+Best regards,
+HR Team
+----------------------------------------
+[2026-07-06T13:39:58.613371] TO: hradmin@hrflow.com
+SUBJECT: LATE ALERT: Donna Smith has not checked in
+BODY:
+Employee Donna Smith (ID: 37) has not checked in today (2026-07-06) by 10:00 AM limit.
+----------------------------------------
+[2026-07-06T13:39:58.616585] TO: donna.smith@hrflow.com
+SUBJECT: Late Check-In Reminder
+BODY:
+Dear Donna,
+
+This is a friendly reminder that you have not checked in on HRFlow today (2026-07-06). The daily check-in limit is 10:00 AM. Please check in as soon as possible.
+
+Best regards,
+HR Team
+----------------------------------------
+[2026-07-06T13:39:58.618535] TO: hradmin@hrflow.com
+SUBJECT: LATE ALERT: Jennifer Perez has not checked in
+BODY:
+Employee Jennifer Perez (ID: 38) has not checked in today (2026-07-06) by 10:00 AM limit.
+----------------------------------------
+[2026-07-06T13:39:58.621322] TO: jennifer.perez@hrflow.com
+SUBJECT: Late Check-In Reminder
+BODY:
+Dear Jennifer,
+
+This is a friendly reminder that you have not checked in on HRFlow today (2026-07-06). The daily check-in limit is 10:00 AM. Please check in as soon as possible.
+
+Best regards,
+HR Team
+----------------------------------------
+[2026-07-06T13:39:58.625777] TO: hradmin@hrflow.com
+SUBJECT: LATE ALERT: Sarah Taylor has not checked in
+BODY:
+Employee Sarah Taylor (ID: 39) has not checked in today (2026-07-06) by 10:00 AM limit.
+----------------------------------------
+[2026-07-06T13:39:58.630221] TO: sarah.taylor@hrflow.com
+SUBJECT: Late Check-In Reminder
+BODY:
+Dear Sarah,
+
+This is a friendly reminder that you have not checked in on HRFlow today (2026-07-06). The daily check-in limit is 10:00 AM. Please check in as soon as possible.
+
+Best regards,
+HR Team
+----------------------------------------
+[2026-07-06T13:39:58.633654] TO: hradmin@hrflow.com
+SUBJECT: LATE ALERT: Margaret Martinez has not checked in
+BODY:
+Employee Margaret Martinez (ID: 40) has not checked in today (2026-07-06) by 10:00 AM limit.
+----------------------------------------
+[2026-07-06T13:39:58.636533] TO: margaret.martinez@hrflow.com
+SUBJECT: Late Check-In Reminder
+BODY:
+Dear Margaret,
+
+This is a friendly reminder that you have not checked in on HRFlow today (2026-07-06). The daily check-in limit is 10:00 AM. Please check in as soon as possible.
+
+Best regards,
+HR Team
+----------------------------------------
+[2026-07-06T13:39:58.639454] TO: hradmin@hrflow.com
+SUBJECT: LATE ALERT: William Williams has not checked in
+BODY:
+Employee William Williams (ID: 41) has not checked in today (2026-07-06) by 10:00 AM limit.
+----------------------------------------
+[2026-07-06T13:39:58.642761] TO: william.williams@hrflow.com
+SUBJECT: Late Check-In Reminder
+BODY:
+Dear William,
+
+This is a friendly reminder that you have not checked in on HRFlow today (2026-07-06). The daily check-in limit is 10:00 AM. Please check in as soon as possible.
+
+Best regards,
+HR Team
+----------------------------------------
+[2026-07-06T13:39:58.647169] TO: hradmin@hrflow.com
+SUBJECT: LATE ALERT: Elizabeth Wilson has not checked in
+BODY:
+Employee Elizabeth Wilson (ID: 42) has not checked in today (2026-07-06) by 10:00 AM limit.
+----------------------------------------
+[2026-07-06T13:39:58.648660] TO: elizabeth.wilson@hrflow.com
+SUBJECT: Late Check-In Reminder
+BODY:
+Dear Elizabeth,
+
+This is a friendly reminder that you have not checked in on HRFlow today (2026-07-06). The daily check-in limit is 10:00 AM. Please check in as soon as possible.
+
+Best regards,
+HR Team
+----------------------------------------
+[2026-07-06T13:39:58.651415] TO: hradmin@hrflow.com
+SUBJECT: LATE ALERT: Patricia Lewis has not checked in
+BODY:
+Employee Patricia Lewis (ID: 43) has not checked in today (2026-07-06) by 10:00 AM limit.
+----------------------------------------
+[2026-07-06T13:39:58.652611] TO: patricia.lewis@hrflow.com
+SUBJECT: Late Check-In Reminder
+BODY:
+Dear Patricia,
+
+This is a friendly reminder that you have not checked in on HRFlow today (2026-07-06). The daily check-in limit is 10:00 AM. Please check in as soon as possible.
+
+Best regards,
+HR Team
+----------------------------------------
+[2026-07-06T13:39:58.654112] TO: hradmin@hrflow.com
+SUBJECT: LATE ALERT: Daniel Thompson has not checked in
+BODY:
+Employee Daniel Thompson (ID: 44) has not checked in today (2026-07-06) by 10:00 AM limit.
+----------------------------------------
+[2026-07-06T13:39:58.655179] TO: daniel.thompson@hrflow.com
+SUBJECT: Late Check-In Reminder
+BODY:
+Dear Daniel,
+
+This is a friendly reminder that you have not checked in on HRFlow today (2026-07-06). The daily check-in limit is 10:00 AM. Please check in as soon as possible.
+
+Best regards,
+HR Team
+----------------------------------------

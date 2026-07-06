@@ -1,0 +1,24 @@
+# Node dependencies
+node_modules/
+
+# Python cache and compile files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Local SQLite Database
+backend/hrflow.db
+
+# Uploaded documents
+backend/uploads/*
+!backend/uploads/.gitkeep
+
+# Environment/credentials files
+.env
+.env.local
+
+# Editor/System directories
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
